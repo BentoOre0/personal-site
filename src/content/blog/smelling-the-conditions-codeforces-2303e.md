@@ -101,6 +101,8 @@ c_r = \sum_{x} q\big(x,\ \text{parent of } x \text{ when rooted at } r\big)
 $$
 
 > I found this really elegant. The count is about the whole tree, but each term only cares about one node and which way is up. Encoding the tree as queries like this felt really novel to me, and I came up with the q(node, par) idea myself. Yey!
+>
+> I took inspiration from the unit step function from my signals classes. It’s sort of a sum of binary logic.
 
 ## 4. Cut one edge into A and B
 

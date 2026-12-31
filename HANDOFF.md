@@ -15,7 +15,7 @@ session logs and no longer read as a handoff.
 commit sha; it was wrong within two commits every time, so it names the
 branch now and the rev block at the foot of the site dates the deploy.
 
-**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-ups went up with #15, and the intro line is live once its PR merges. The
+**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-ups went up with #15 and #16, and the unit step line is live once its PR merges. The
 11 Sep note and the 1 Nov Bellhop work went up with PR #10, and the sketch's
 SVG-to-PNG swap with PR #11. The résumé link will need repointing again
 whenever the PDF is reuploaded; see `## 8 Sep`.
@@ -335,7 +335,10 @@ with eight diagram PNGs. Seen on localhost as it went.
   A second commit, rev 5.6 to 5.7, opens the post on his intuition line;
   the "meta intuition and proof by AC" sentence was cut at his request.
   A third, rev 5.7 to 5.8, adds the problem's rating, 2100, from him and
-  not checked against Codeforces.
+  not checked against Codeforces. All three went up with PR #16.
+- **Unit step line, `fix/post-2303e-unit-step`, rev 5.8 to 5.9**, at his
+  direction: a thought line in step 3, after "Yey!", crediting the unit
+  step function from his signals classes for q(node, par).
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
