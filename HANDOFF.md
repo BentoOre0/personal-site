@@ -20,8 +20,9 @@ branch now and the rev block at the foot of the site dates the deploy.
 SVG-to-PNG swap with PR #11. The résumé link will need repointing again
 whenever the PDF is reuploaded; see `## 8 Sep`.
 
-**Seven pages as of 31 Dec**: homepage, `/blog`, the two real posts,
-their `about-me` and `competitive-programming` tag archives, and 404. It
+**Eight pages as of 31 Dec**: homepage, `/blog`, the two real posts,
+their `about-me`, `competitive-programming` and `signals-and-systems` tag
+archives, and 404. It
 was five, not twelve, and that is the intended state rather than a
 regression. The five Astro demo posts and their four tag archives
 stopped being built when they became `draft: true`. Every one of those
@@ -346,7 +347,9 @@ with eight diagram PNGs. Seen on localhost as it went.
   from his bold definition above it, root clause included (rev 6.3). A
   fifth, rev 6.3 to 6.4, reorders step 3 to his account: pairs fail, c is
   hard to encode, a 0/1 function to sum, the unit step, then q (now only
-  the cases block; the bold sentence is gone), the sum, and "Yey!" last.
+  the cases block; the bold sentence is gone), the sum, and "Yey!" last. A
+  sixth, rev 6.4 to 6.5, adds the `signals-and-systems` tag, his request,
+  which builds an eighth page, its tag archive.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

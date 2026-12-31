@@ -2,7 +2,7 @@
 title: 'Smelling the conditions: Codeforces 2303E'
 description: 'On this problem I practised something I call smelling the conditions. Find a bound, ask why it is true, and reason from there.'
 pubDate: 'Dec 31 2026'
-tags: ['competitive-programming']
+tags: ['competitive-programming', 'signals-and-systems']
 ---
 
 In contests I often have an intuition as to how to start, but sometimes I genuinely don’t know what to do. So on this problem I practised something else, which I call **smelling the conditions**. Find a bound, ask why it’s true, and reason from there.
