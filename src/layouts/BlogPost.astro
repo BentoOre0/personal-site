@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import 'katex/dist/katex.min.css';
 import type { CollectionEntry } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -221,6 +222,14 @@ const { title, description, pubDate, updatedDate, heroImage, tags, noindex } = A
 	.prose :global(pre code) {
 		background: none;
 		padding: 0;
+	}
+
+	.prose :global(.katex-display) {
+		/* A long display equation scrolls inside the measure, like a
+		   table, instead of pushing the whole page sideways. */
+		overflow-x: auto;
+		overflow-y: hidden;
+		margin-block: 0 var(--s-4);
 	}
 
 	.prose :global(table) {
