@@ -362,7 +362,8 @@ with eight diagram PNGs. Seen on localhost as it went.
   a direction" thought line before the q lead-in, which now says "from the
   unit step" so it does not point at the question. A twelfth, rev 7.0 to 7.1,
   adds his point that naming par forces the direction of the search: for
-  trees it encodes the vis array of a BFS or DFS.
+  trees it encodes the vis array of a BFS or DFS. A thirteenth, rev 7.1 to 7.2,
+  tightens that paragraph at his request; same points, fewer words.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

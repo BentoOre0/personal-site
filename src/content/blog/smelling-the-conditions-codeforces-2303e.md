@@ -91,7 +91,7 @@ $$
 
 > Hmmm i was thinking how do I express the repeated subtree queries to kind of easily remove overlaps..? How do i encode a direction in my function?
 
-Taking inspiration from the unit step, I made the same kind of switch. It compares a node against everything downstream of it, which is its subtree. par is the one neighbour behind it. Naming par forces the direction of the search: for trees, it encodes the vis array in your BFS or DFS, because the search never goes back through par. That is enough to pick out the subtree, without fixing a root for the whole tree. Rooting at r just decides which neighbour is par for each node.
+Taking inspiration from the unit step, I made the same kind of switch: q(node, par) is 1 when node beats its whole subtree. par is the neighbour it came from, and naming it sets the direction. On a tree, par does the job of the vis array in a BFS or DFS: you never step back through it, so everything you can reach is exactly the subtree. So q needs no fixed root. Rooting at r only decides which neighbour is par for each node.
 
 $$
 q(\text{node}, \text{par}) = \begin{cases} 1 & \text{node beats everyone it can reach without going through par} \\ 0 & \text{otherwise} \end{cases}
