@@ -367,7 +367,8 @@ with eight diagram PNGs. Seen on localhost as it went.
   fourteenth, rev 7.2 to 7.3, replaces step 6's "Two regions would need 2
   maximums" with his two-peak argument: down then up again, but c never goes
   up moving away from the GM. He said "can only go down"; it reads "can never
-  go up", since a 0 edge keeps c level.
+  go up", since a 0 edge keeps c level. Rev 7.4 makes the bold line "Two or
+  more peaks are impossible."
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
