@@ -334,6 +334,8 @@ with eight diagram PNGs. Seen on localhost as it went.
   documentation of smelling each condition, rather than the solution.
   A second commit, rev 5.6 to 5.7, opens the post on his intuition line;
   the "meta intuition and proof by AC" sentence was cut at his request.
+  A third, rev 5.7 to 5.8, adds the problem's rating, 2100, from him and
+  not checked against Codeforces.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
