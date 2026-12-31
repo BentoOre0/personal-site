@@ -104,6 +104,12 @@ $$
 >
 > I took inspiration from the unit step function from my signals classes. It’s sort of a sum of binary logic.
 
+If you haven’t met it, the unit step function is 0 before t = 0 and 1 from then on. (This u has nothing to do with the vertex u later.)
+
+$$
+u(t) = \begin{cases} 1 & t \ge 0 \\ 0 & t < 0 \end{cases}
+$$
+
 ## 4. Cut one edge into A and B
 
 > Arbitrary pairs got me nowhere. What about c\_u - c\_v for two neighbours? I was trying to find more about the local condition, smell the bound... somewhere.

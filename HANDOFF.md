@@ -338,7 +338,9 @@ with eight diagram PNGs. Seen on localhost as it went.
   not checked against Codeforces. All three went up with PR #16.
 - **Unit step line, `fix/post-2303e-unit-step`, rev 5.8 to 5.9**, at his
   direction: a thought line in step 3, after "Yey!", crediting the unit
-  step function from his signals classes for q(node, par).
+  step function from his signals classes for q(node, par). A second commit,
+  rev 5.9 to 6.0, defines u(t) below it with a KaTeX cases block, and notes
+  that this u is not the vertex u of step 4.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
