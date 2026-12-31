@@ -2,12 +2,12 @@
 title: 'Smelling the conditions: Codeforces 2303E'
 description: 'On this problem I practised something I call smelling the conditions. Find a bound, ask why it is true, and reason from there.'
 pubDate: 'Dec 31 2026'
-tags: ['competitive-programming']
+tags: ['competitive-programming', 'signals-and-systems']
 ---
 
 In contests I often have an intuition as to how to start, but sometimes I genuinely don’t know what to do. So on this problem I practised something else, which I call **smelling the conditions**. Find a bound, ask why it’s true, and reason from there.
 
-This problem is a good example. It’s rated 2100, which I should be able to have at least some intuition for, not completely zero.
+This problem is a good example. It’s rated 2100, which I should be able to have at least some intuition for, not completely zero. I think this problem is worth a blog because I also found a clever little inspiration from my signals classes as I progressed through it.
 
 > I literally had no intuition. What do I do?
 
@@ -77,9 +77,27 @@ To answer that, I needed notation. My first try was comparing arbitrary pairs of
 
 > If u beats v and v loses to k, what do I know about u against k? Nothing.
 
-Nothing useful came out of pairs, so I compared one node against everything behind it instead:
+Nothing useful came out of pairs. I was having a hard time encoding the c value at all, so I tried thinking about something like a 0/1 function and summing it up.
 
-**q(node, par) = 1 if node beats everyone it can reach without going through par, and 0 otherwise.** For the root, par = -1.
+> I took inspiration from the unit step function from my signals classes. It’s sort of a sum of binary logic.
+>
+> wow my engphys background is finally useful for inspiration (my gpa in that class is cooked)
+
+If you haven’t met it, the unit step function is 0 before t = 0 and 1 from then on. (This u has nothing to do with the vertex u later.)
+
+$$
+u(t) = \begin{cases} 1 & t \ge 0 \\ 0 & t < 0 \end{cases}
+$$
+
+> Hmmm i was thinking how do I express the repeated subtree queries to kind of easily remove overlaps..? How do i encode a direction in my function?
+
+Taking inspiration from the unit step, I made the same kind of switch: q(node, par) is 1 when node beats its whole subtree. par is the neighbour it came from, and naming it sets the direction. On a tree, par does the job of the vis array in a BFS or DFS: you never step back through it, so everything you can reach is exactly the subtree. So q needs no fixed root. Rooting at r only decides which neighbour is par for each node.
+
+$$
+q(\text{node}, \text{par}) = \begin{cases} 1 & \text{node beats everyone it can reach without going through par} \\ 0 & \text{otherwise} \end{cases}
+$$
+
+For the root, par = -1.
 
 That is exactly what “respected” means, so c\_r becomes a plain sum with one term per vertex:
 
@@ -177,7 +195,7 @@ The compass always points towards the higher c. Follow it from anywhere and you 
 
 > necessary condition we must have 1 maximum cr, and it must be a single continuous region otherwise, there are 2 max ranks which are the same this is false
 
-**Two regions would need 2 maximums, so it’s impossible.** So:
+**Two or more peaks are impossible.** Walking from one region of highest c to another, I would have to go down and then go up again. But moving away from the GM, c can never go up, so a second peak can’t happen. So:
 
 - the vertices with the highest c form a single connected blob
 - every edge inside the blob has Δ = 0
@@ -332,6 +350,9 @@ This got AC, in O(n) per test. Each part matches a step above:
 My first `check` was wrong. It let a parent pass its max down to its children, so vertices lost to ranks that weren’t below them. Going through the BFS order in reverse fixes that, because every child is finished before its parent.
 
 > also annoying patch work solution w the `n == 1`, i only found this case after the fact but yeah that should be trivial hehehe
+
+<details class="code">
+<summary>C++, 223 lines</summary>
 
 ```cpp
 #include <bits/stdc++.h>
@@ -558,6 +579,8 @@ int main(){
     }
 }
 ```
+
+</details>
 
 ## What I’d tell myself next time
 

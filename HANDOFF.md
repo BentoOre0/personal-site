@@ -15,13 +15,14 @@ session logs and no longer read as a handoff.
 commit sha; it was wrong within two commits every time, so it names the
 branch now and the rev block at the foot of the site dates the deploy.
 
-**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-ups went up with #15, and the intro line is live once its PR merges. The
+**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-ups went up with #15 and #16, and the unit step line is live once its PR merges. The
 11 Sep note and the 1 Nov Bellhop work went up with PR #10, and the sketch's
 SVG-to-PNG swap with PR #11. The résumé link will need repointing again
 whenever the PDF is reuploaded; see `## 8 Sep`.
 
-**Seven pages as of 31 Dec**: homepage, `/blog`, the two real posts,
-their `about-me` and `competitive-programming` tag archives, and 404. It
+**Eight pages as of 31 Dec**: homepage, `/blog`, the two real posts,
+their `about-me`, `competitive-programming` and `signals-and-systems` tag
+archives, and 404. It
 was five, not twelve, and that is the intended state rather than a
 regression. The five Astro demo posts and their four tag archives
 stopped being built when they became `draft: true`. Every one of those
@@ -335,7 +336,39 @@ with eight diagram PNGs. Seen on localhost as it went.
   A second commit, rev 5.6 to 5.7, opens the post on his intuition line;
   the "meta intuition and proof by AC" sentence was cut at his request.
   A third, rev 5.7 to 5.8, adds the problem's rating, 2100, from him and
-  not checked against Codeforces.
+  not checked against Codeforces. All three went up with PR #16.
+- **Unit step line, `fix/post-2303e-unit-step`, rev 5.8 to 5.9**, at his
+  direction: a thought line in step 3, after "Yey!", crediting the unit
+  step function from his signals classes for q(node, par). A second commit,
+  rev 5.9 to 6.0, defines u(t) below it with a KaTeX cases block, and notes
+  that this u is not the vertex u of step 4. A third, rev 6.0 to 6.1, adds his
+  "engphys background is finally useful" thought line after it. A fourth,
+  rev 6.1 to 6.2, defines q(node, par) as a cases block under u(t), worded
+  from his bold definition above it, root clause included (rev 6.3). A
+  fifth, rev 6.3 to 6.4, reorders step 3 to his account: pairs fail, c is
+  hard to encode, a 0/1 function to sum, the unit step, then q (now only
+  the cases block; the bold sentence is gone), the sum, and "Yey!" last. A
+  sixth, rev 6.4 to 6.5, adds the `signals-and-systems` tag, his request,
+  which builds an eighth page, its tag archive. A seventh, rev 6.5 to 6.6,
+  adds to the intro why the problem is worth a post: the signals
+  inspiration. An eighth, rev 6.6 to 6.7, rewords it to his "also ... as I
+  progressed through" version. A ninth, rev 6.7 to 6.8, rewords the q lead-in
+  from his note: q compares a node against its subtree (downstream), and par
+  is the one neighbour behind it, which is what picks the subtree out. A
+  tenth, rev 6.8 to 6.9, folds the C++ listing into `<details class="code">`
+  with a `C++, 223 lines` summary; the bar is styled in `BlogPost.astro` from
+  the code box's own tokens, a red `+` turning to a minus when open. Native
+  element, no script. An eleventh, rev 6.9 to 7.0, adds his "how do I encode
+  a direction" thought line before the q lead-in, which now says "from the
+  unit step" so it does not point at the question. A twelfth, rev 7.0 to 7.1,
+  adds his point that naming par forces the direction of the search: for
+  trees it encodes the vis array of a BFS or DFS. A thirteenth, rev 7.1 to 7.2,
+  tightens that paragraph at his request; same points, fewer words. A
+  fourteenth, rev 7.2 to 7.3, replaces step 6's "Two regions would need 2
+  maximums" with his two-peak argument: down then up again, but c never goes
+  up moving away from the GM. He said "can only go down"; it reads "can never
+  go up", since a 0 edge keeps c level. Rev 7.4 makes the bold line "Two or
+  more peaks are impossible."
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
