@@ -77,9 +77,25 @@ To answer that, I needed notation. My first try was comparing arbitrary pairs of
 
 > If u beats v and v loses to k, what do I know about u against k? Nothing.
 
-Nothing useful came out of pairs, so I compared one node against everything behind it instead:
+Nothing useful came out of pairs. I was having a hard time encoding the c value at all, so I tried thinking about something like a 0/1 function and summing it up.
 
-**q(node, par) = 1 if node beats everyone it can reach without going through par, and 0 otherwise.** For the root, par = -1.
+> I took inspiration from the unit step function from my signals classes. It’s sort of a sum of binary logic.
+>
+> wow my engphys background is finally useful for inspiration (my gpa in that class is cooked)
+
+If you haven’t met it, the unit step function is 0 before t = 0 and 1 from then on. (This u has nothing to do with the vertex u later.)
+
+$$
+u(t) = \begin{cases} 1 & t \ge 0 \\ 0 & t < 0 \end{cases}
+$$
+
+Taking inspiration from that, I made the same kind of switch, comparing one node against everything behind it:
+
+$$
+q(\text{node}, \text{par}) = \begin{cases} 1 & \text{node beats everyone it can reach without going through par} \\ 0 & \text{otherwise} \end{cases}
+$$
+
+For the root, par = -1.
 
 That is exactly what “respected” means, so c\_r becomes a plain sum with one term per vertex:
 
@@ -101,24 +117,6 @@ c_r = \sum_{x} q\big(x,\ \text{parent of } x \text{ when rooted at } r\big)
 $$
 
 > I found this really elegant. The count is about the whole tree, but each term only cares about one node and which way is up. Encoding the tree as queries like this felt really novel to me, and I came up with the q(node, par) idea myself. Yey!
->
-> I took inspiration from the unit step function from my signals classes. It’s sort of a sum of binary logic.
->
-> wow my engphys background is finally useful for inspiration (my gpa in that class is cooked)
-
-If you haven’t met it, the unit step function is 0 before t = 0 and 1 from then on. (This u has nothing to do with the vertex u later.)
-
-$$
-u(t) = \begin{cases} 1 & t \ge 0 \\ 0 & t < 0 \end{cases}
-$$
-
-q(node, par) is the same kind of switch:
-
-$$
-q(\text{node}, \text{par}) = \begin{cases} 1 & \text{node beats everyone it can reach without going through par} \\ 0 & \text{otherwise} \end{cases}
-$$
-
-For the root, par = -1.
 
 ## 4. Cut one edge into A and B
 
