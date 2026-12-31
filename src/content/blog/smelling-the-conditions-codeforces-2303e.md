@@ -611,6 +611,7 @@ This is an exchange argument. Take a valid answer with the GM at u, and move the
 1. Every other vertex keeps the same parent, so it keeps the same instruction.
 2. v becomes the root, so it has no instruction at all.
 3. u becomes a 0. It isn’t a leaf, so it still has a neighbour below it to lose to.
+4. The count survives too. Rooted at the GM, the respected vertices are the GM plus one vertex per +1 edge. Edge u-v is 0 either way and no other edge changes, so the number of +1 edges is the same, and c\_u = c\_v, so the step 10 check still passes.
 
 Nothing breaks, so v works too. The blob is connected, so I can step from any blob vertex to any other this way.
 

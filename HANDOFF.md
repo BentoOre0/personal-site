@@ -325,7 +325,9 @@ with eight diagram PNGs. Seen on localhost as it went.
   the inequalities table. In his code, `roots` is now `leaves` (the
   sentence explaining it is gone) and the comment says `value maxc`, not
   `value n`. The renamed code was compiled and run on samples 1 and 2. A second commit, rev 5.3 to 5.4,
-  renamed `rootcount` to `leafcount` the same way.
+  renamed `rootcount` to `leafcount` the same way. A third, rev 5.4 to 5.5,
+  added point 4 to the Scratch work exchange argument, at his direction:
+  the count survives the GM moving, not just the instructions.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
