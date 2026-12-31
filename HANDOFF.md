@@ -343,7 +343,7 @@ with eight diagram PNGs. Seen on localhost as it went.
   that this u is not the vertex u of step 4. A third, rev 6.0 to 6.1, adds his
   "engphys background is finally useful" thought line after it. A fourth,
   rev 6.1 to 6.2, defines q(node, par) as a cases block under u(t), worded
-  from his bold definition above it.
+  from his bold definition above it, root clause included (rev 6.3).
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

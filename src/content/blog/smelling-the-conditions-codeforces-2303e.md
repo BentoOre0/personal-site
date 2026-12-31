@@ -118,6 +118,8 @@ $$
 q(\text{node}, \text{par}) = \begin{cases} 1 & \text{node beats everyone it can reach without going through par} \\ 0 & \text{otherwise} \end{cases}
 $$
 
+For the root, par = -1.
+
 ## 4. Cut one edge into A and B
 
 > Arbitrary pairs got me nowhere. What about c\_u - c\_v for two neighbours? I was trying to find more about the local condition, smell the bound... somewhere.
