@@ -224,6 +224,51 @@ const { title, description, pubDate, updatedDate, heroImage, tags, noindex } = A
 		padding: 0;
 	}
 
+	/* A long listing folds away behind a bar drawn like the code box it
+	   opens: `<details class="code">` in the post, with a `<summary>`
+	   that says what is inside. Native, so it needs no script. */
+	.prose :global(details.code) {
+		margin-block: 0 var(--s-4);
+	}
+
+	.prose :global(details.code > summary) {
+		display: flex;
+		gap: var(--s-2);
+		cursor: pointer;
+		list-style: none;
+		font-family: var(--font-geist-mono);
+		font-size: var(--t-xs);
+		background: var(--wash);
+		border: var(--hairline) solid var(--rule);
+		padding: var(--s-2) var(--s-3);
+	}
+
+	.prose :global(details.code > summary::-webkit-details-marker) {
+		display: none;
+	}
+
+	.prose :global(details.code > summary::before) {
+		content: '+';
+		color: var(--accent);
+		inline-size: 1ch;
+	}
+
+	.prose :global(details.code[open] > summary::before) {
+		content: '\2212';
+	}
+
+	.prose :global(details.code > summary:hover) {
+		background: var(--accent-wash);
+	}
+
+	.prose :global(details.code[open] > summary) {
+		border-bottom: 0;
+	}
+
+	.prose :global(details.code > pre) {
+		margin-block: 0;
+	}
+
 	.prose :global(.katex-display) {
 		/* A long display equation scrolls inside the measure, like a
 		   table, instead of pushing the whole page sideways. */

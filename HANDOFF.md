@@ -354,7 +354,13 @@ with eight diagram PNGs. Seen on localhost as it went.
   inspiration. An eighth, rev 6.6 to 6.7, rewords it to his "also ... as I
   progressed through" version. A ninth, rev 6.7 to 6.8, rewords the q lead-in
   from his note: q compares a node against its subtree (downstream), and par
-  is the one neighbour behind it, which is what picks the subtree out.
+  is the one neighbour behind it, which is what picks the subtree out. A
+  tenth, rev 6.8 to 6.9, folds the C++ listing into `<details class="code">`
+  with a `C++, 223 lines` summary; the bar is styled in `BlogPost.astro` from
+  the code box's own tokens, a red `+` turning to a minus when open. Native
+  element, no script. An eleventh, rev 6.9 to 7.0, adds his "how do I encode
+  a direction" thought line before the q lead-in, which now says "from the
+  unit step" so it does not point at the question.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

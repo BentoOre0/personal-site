@@ -349,6 +349,9 @@ My first `check` was wrong. It let a parent pass its max down to its children, s
 
 > also annoying patch work solution w the `n == 1`, i only found this case after the fact but yeah that should be trivial hehehe
 
+<details class="code">
+<summary>C++, 223 lines</summary>
+
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
@@ -574,6 +577,8 @@ int main(){
     }
 }
 ```
+
+</details>
 
 ## What I’d tell myself next time
 
