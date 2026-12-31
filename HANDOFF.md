@@ -352,7 +352,9 @@ with eight diagram PNGs. Seen on localhost as it went.
   which builds an eighth page, its tag archive. A seventh, rev 6.5 to 6.6,
   adds to the intro why the problem is worth a post: the signals
   inspiration. An eighth, rev 6.6 to 6.7, rewords it to his "also ... as I
-  progressed through" version.
+  progressed through" version. A ninth, rev 6.7 to 6.8, rewords the q lead-in
+  from his note: q compares a node against its subtree (downstream), and par
+  is the one neighbour behind it, which is what picks the subtree out.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

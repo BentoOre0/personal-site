@@ -89,7 +89,7 @@ $$
 u(t) = \begin{cases} 1 & t \ge 0 \\ 0 & t < 0 \end{cases}
 $$
 
-Taking inspiration from that, I made the same kind of switch, comparing one node against everything behind it:
+Taking inspiration from that, I made the same kind of switch. It compares a node against everything downstream of it, which is its subtree. par is the one neighbour behind it, so naming par is enough to pick out the subtree, without fixing a root for the whole tree. Rooting at r just decides which neighbour is par for each node.
 
 $$
 q(\text{node}, \text{par}) = \begin{cases} 1 & \text{node beats everyone it can reach without going through par} \\ 0 & \text{otherwise} \end{cases}
