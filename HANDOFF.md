@@ -340,7 +340,8 @@ with eight diagram PNGs. Seen on localhost as it went.
   direction: a thought line in step 3, after "Yey!", crediting the unit
   step function from his signals classes for q(node, par). A second commit,
   rev 5.9 to 6.0, defines u(t) below it with a KaTeX cases block, and notes
-  that this u is not the vertex u of step 4.
+  that this u is not the vertex u of step 4. A third, rev 6.0 to 6.1, adds his
+  "engphys background is finally useful" thought line after it.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

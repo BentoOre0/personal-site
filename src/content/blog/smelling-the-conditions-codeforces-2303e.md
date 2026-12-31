@@ -103,6 +103,8 @@ $$
 > I found this really elegant. The count is about the whole tree, but each term only cares about one node and which way is up. Encoding the tree as queries like this felt really novel to me, and I came up with the q(node, par) idea myself. Yey!
 >
 > I took inspiration from the unit step function from my signals classes. It’s sort of a sum of binary logic.
+>
+> wow my engphys background is finally useful for inspiration (my gpa in that class is cooked)
 
 If you haven’t met it, the unit step function is 0 before t = 0 and 1 from then on. (This u has nothing to do with the vertex u later.)
 
