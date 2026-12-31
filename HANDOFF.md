@@ -363,7 +363,11 @@ with eight diagram PNGs. Seen on localhost as it went.
   unit step" so it does not point at the question. A twelfth, rev 7.0 to 7.1,
   adds his point that naming par forces the direction of the search: for
   trees it encodes the vis array of a BFS or DFS. A thirteenth, rev 7.1 to 7.2,
-  tightens that paragraph at his request; same points, fewer words.
+  tightens that paragraph at his request; same points, fewer words. A
+  fourteenth, rev 7.2 to 7.3, replaces step 6's "Two regions would need 2
+  maximums" with his two-peak argument: down then up again, but c never goes
+  up moving away from the GM. He said "can only go down"; it reads "can never
+  go up", since a 0 edge keeps c level.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

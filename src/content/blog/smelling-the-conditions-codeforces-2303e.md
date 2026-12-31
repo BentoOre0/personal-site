@@ -195,7 +195,7 @@ The compass always points towards the higher c. Follow it from anywhere and you 
 
 > necessary condition we must have 1 maximum cr, and it must be a single continuous region otherwise, there are 2 max ranks which are the same this is false
 
-**Two regions would need 2 maximums, so it’s impossible.** So:
+**Two peaks are impossible.** Walking from one region of highest c to another, I would have to go down and then go up again. But moving away from the GM, c can never go up, so a second peak can’t happen. So:
 
 - the vertices with the highest c form a single connected blob
 - every edge inside the blob has Δ = 0
