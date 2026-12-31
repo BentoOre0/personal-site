@@ -507,15 +507,15 @@ vector<ll> solve(){
 
     //find a root that is the leaf if it exists;
 
-    int rootcount = 0;
+    int leafcount = 0;
     for(int i = 0; i < n; i++){
         if(c[i] == maxc && deg[i] == 1){
             root = i;
-            rootcount++;
+            leafcount++;
         }
     }
 
-    if(rootcount > 1){
+    if(leafcount > 1){
         return {-1};
     }
 
