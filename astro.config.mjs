@@ -3,6 +3,8 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
+import rehypeKatex from 'rehype-katex';
+import remarkMath from 'remark-math';
 import { defineConfig, fontProviders } from 'astro/config';
 
 /*
@@ -52,6 +54,13 @@ const monoFallbacks = [
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://jeremyaidanhernandezyu.vercel.app',
+	/* Math in posts: $inline$ and $$display$$, rendered to HTML at build
+	   time by KaTeX. No script ships to the browser; the stylesheet is
+	   imported by BlogPost.astro. */
+	markdown: {
+		remarkPlugins: [remarkMath],
+		rehypePlugins: [rehypeKatex],
+	},
 	integrations: [
 		mdx(),
 		sitemap({

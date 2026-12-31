@@ -15,16 +15,15 @@ session logs and no longer read as a handoff.
 commit sha; it was wrong within two commits every time, so it names the
 branch now and the rev block at the foot of the site dates the deploy.
 
-**Everything in this file is live up to and including `## 1 Nov`.** The
+**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` is live once its PR merges. The
 11 Sep note and the 1 Nov Bellhop work went up with PR #10, and the sketch's
 SVG-to-PNG swap with PR #11. The résumé link will need repointing again
 whenever the PDF is reuploaded; see `## 8 Sep`.
 
-**`feat/bellhop-edge-ai` is pushed and not merged** (`## 7 Nov`).
-
-**Five pages, not twelve**, and that is the intended state rather than a
-regression: homepage, `/blog`, the one real post, its `about-me` tag
-archive, and 404. The five Astro demo posts and their four tag archives
+**Seven pages as of 31 Dec**: homepage, `/blog`, the two real posts,
+their `about-me` and `competitive-programming` tag archives, and 404. It
+was five, not twelve, and that is the intended state rather than a
+regression. The five Astro demo posts and their four tag archives
 stopped being built when they became `draft: true`. Every one of those
 pages returns the moment a real post carries the tag.
 
@@ -211,7 +210,7 @@ the page and the only one with nothing to look at.
    16 and 6. Note the pattern that works; he answers precisely when
    asked about a *named element*, and not at all when asked "how should
    it look".
-2. **Write one post.** *His to write, not the assistant's.* Drafting in
+2. **Write one post.** Done 31 Dec, by him (`## 31 Dec`). *Further posts are his to write, not the assistant's.* Drafting in
    his voice would be inventing content. Offer to edit, structure, or set
    up the file, never to author it. `src/content/_post-template.md` is
    the starting point.
@@ -291,6 +290,41 @@ them. The rule is in `CLAUDE.md` under Scope.
 
 Links pointing at other repositories can move without warning. If one breaks,
 repoint it here.
+
+## 31 Dec
+
+On `feat/post-2303e`, branched from `feat/icpc-result` after #13 merged.
+`REVISION.rev` 5.1 to 5.2. **His second post**, "Smelling the conditions:
+Codeforces 2303E", written by him and exported from elsewhere as Markdown
+with eight diagram PNGs. Seen on localhost as it went.
+
+- **Conversion only.** The export's H1 and byline became frontmatter, and
+  its auto-generated image descriptions (the `+ 2 [1] (Root at vertex 1)`
+  lists, the only place the export had em dashes and emojis) were dropped;
+  each image keeps its alt text. Images live in
+  `src/assets/blog/smelling-the-conditions/`. The two `*` footnote links
+  pointed at export anchors and now point at the Scratch work headings.
+- **Math works now.** `remark-math`, `rehype-katex` and `katex` were added
+  with his go-ahead; `astro.config.mjs` wires the plugins, `BlogPost.astro`
+  imports the stylesheet and lets `.katex-display` scroll sideways like a
+  table. KaTeX renders at build time; no script ships. No other post
+  contains a `$`, so nothing else changed.
+- **His additions, at his direction**: a bold leaf condition in step 9, an
+  inequalities table after the lessons, a Consolidation list of every
+  necessary condition above the flowchart (replacing "The whole argument
+  in one picture"), the step 8 "orders could not find themselves" and the
+  `n == 1` thought lines, the per-node/edges lesson, and a reworded
+  sufficiency sentence in step 10. The step 6 "drop and later rise"
+  sentence was cut at his request.
+- **Left open, asked and not answered:** "in anyway" in step 7 stays as he
+  typed it; the flowchart caption says 6 conditions while the
+  Consolidation list has 7 (it adds the step 1 range check); the
+  description, the `competitive-programming` tag and the URL were set by
+  the assistant and not objected to.
+- **The dev server can serve a stale post** after an edit to a content
+  file. Restarting it fixed it once this session.
+- `npm audit` reports moderate and high findings in `astro`, `css-what` and
+  `devalue`; they predate the three new packages.
 
 ## 15 Nov
 
