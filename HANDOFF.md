@@ -15,7 +15,7 @@ session logs and no longer read as a handoff.
 commit sha; it was wrong within two commits every time, so it names the
 branch now and the rev block at the foot of the site dates the deploy.
 
-**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` is live once its PR merges. The
+**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-up fixes are live once their PR merges. The
 11 Sep note and the 1 Nov Bellhop work went up with PR #10, and the sketch's
 SVG-to-PNG swap with PR #11. The résumé link will need repointing again
 whenever the PDF is reuploaded; see `## 8 Sep`.
@@ -317,10 +317,17 @@ with eight diagram PNGs. Seen on localhost as it went.
   sufficiency sentence in step 10. The step 6 "drop and later rise"
   sentence was cut at his request.
 - **Left open, asked and not answered:** "in anyway" in step 7 stays as he
-  typed it; the flowchart caption says 6 conditions while the
-  Consolidation list has 7 (it adds the step 1 range check); the
-  description, the `competitive-programming` tag and the URL were set by
-  the assistant and not objected to.
+  typed it; the description, the `competitive-programming` tag and the URL
+  were set by the assistant and not objected to.
+- **Follow-up, `fix/post-2303e-consistency`, rev 5.2 to 5.3**, at his
+  request. Consolidation now lists the flowchart's six conditions in its
+  order; the step 1 range check was the seventh and is still in step 1 and
+  the inequalities table. In his code, `roots` is now `leaves` (the
+  sentence explaining it is gone) and the comment says `value maxc`, not
+  `value n`. The renamed code was compiled and run on samples 1 and 2. A second commit, rev 5.3 to 5.4,
+  renamed `rootcount` to `leafcount` the same way. A third, rev 5.4 to 5.5,
+  added point 4 to the Scratch work exchange argument, at his direction:
+  the count survives the GM moving, not just the instructions.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and

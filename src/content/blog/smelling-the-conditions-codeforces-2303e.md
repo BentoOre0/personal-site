@@ -309,13 +309,12 @@ Every condition so far was necessary. With this last check, they are also suffic
 
 Every necessary condition. If any of these fails, print -1.
 
-1. **Every c is in range:** leaves - 1 <= c\_r <= n. (step 1)
-2. **Neighbours differ by at most 1:** \|c\_u - c\_v\| <= 1 on every edge. (step 4)
-3. **The highest c values form one blob.** Two blobs would need two GMs. (step 6)
-4. **The blob has at most one leaf.** If it has one, the GM goes there. (step 9)
-5. **Rooted at the GM, every edge going down is +1 or 0.** A -1 would put the GM on the child’s side. (steps 5, 8)
-6. **Every leaf except the GM has a +1.** A 0 edge can never end at a leaf, because v < max(B) needs something underneath v. (step 9)
-7. **The count from the GM matches its c.** If one value is right, the differences make all of them right. (step 10)
+1. **Neighbours differ by at most 1:** \|c\_u - c\_v\| <= 1 on every edge. (step 4)
+2. **The highest c values form one blob.** Two blobs would need two GMs. (step 6)
+3. **The blob has at most one leaf.** If it has one, the GM goes there. (step 9)
+4. **Rooted at the GM, every edge going down is +1 or 0.** A -1 would put the GM on the child’s side. (steps 5, 8)
+5. **Every leaf except the GM has a +1.** A 0 edge can never end at a leaf, because v < max(B) needs something underneath v. (step 9)
+6. **The count from the GM matches its c.** If one value is right, the differences make all of them right. (step 10)
 
 ![Diagram: Every condition has to hold before the ranks are printed (The flow of logic: 6 conditions, 2 actions)](../../assets/blog/smelling-the-conditions/chart-317ebdf456101a72.png)
 
@@ -329,8 +328,6 @@ This got AC, in O(n) per test. Each part matches a step above:
 - **`solve`** picks the GM, a blob leaf if there is one (step 9).
 - **`construct`** hands out the ranks with a BFS (step 8), and prints -1 if a leaf gets a 0 (step 9).
 - **`check`** counts the respected vertices from the GM (step 10).
-
-The variable `roots` counts the leaves.
 
 My first `check` was wrong. It let a parent pass its max down to its children, so vertices lost to ranks that weren’t below them. Going through the BFS order in reverse fixes that, because every child is finished before its parent.
 
@@ -471,21 +468,21 @@ vector<ll> solve(){
     }
 
     vector<ll> deg(n,-1);
-    int roots = 0;
+    int leaves = 0;
     for(int i = 0; i < n; i++){
         deg[i] = adj[i].size();
         if(deg[i] == 1){
-            roots++;
+            leaves++;
         }
     }
 
     for(int elem: c){
-        if(elem < roots - 1 || elem > n){
+        if(elem < leaves - 1 || elem > n){
             return {-1};
         }
     }
 
-    //there must be exactly 1 max cc with value n
+    //there must be exactly 1 max cc with value maxc
 
     ll maxc = -1;
     for(int i = 0; i < n; i++){
@@ -510,15 +507,15 @@ vector<ll> solve(){
 
     //find a root that is the leaf if it exists;
 
-    int rootcount = 0;
+    int leafcount = 0;
     for(int i = 0; i < n; i++){
         if(c[i] == maxc && deg[i] == 1){
             root = i;
-            rootcount++;
+            leafcount++;
         }
     }
 
-    if(rootcount > 1){
+    if(leafcount > 1){
         return {-1};
     }
 
@@ -614,6 +611,7 @@ This is an exchange argument. Take a valid answer with the GM at u, and move the
 1. Every other vertex keeps the same parent, so it keeps the same instruction.
 2. v becomes the root, so it has no instruction at all.
 3. u becomes a 0. It isn’t a leaf, so it still has a neighbour below it to lose to.
+4. The count survives too. Rooted at the GM, the respected vertices are the GM plus one vertex per +1 edge. Edge u-v is 0 either way and no other edge changes, so the number of +1 edges is the same, and c\_u = c\_v, so the step 10 check still passes.
 
 Nothing breaks, so v works too. The blob is connected, so I can step from any blob vertex to any other this way.
 
