@@ -5,13 +5,13 @@ pubDate: 'Dec 31 2026'
 tags: ['competitive-programming']
 ---
 
-In contests I often lean on meta intuition and proof by AC: guess, submit, and let the judge tell me if I was right. But sometimes I just don’t have that intuition. So on this problem I practised something else, which I call **smelling the conditions**. Find a bound, ask why it’s true, and reason from there.
+In contests I often have an intuition as to how to start, but sometimes I genuinely don’t know what to do. So on this problem I practised something else, which I call **smelling the conditions**. Find a bound, ask why it’s true, and reason from there.
 
-This problem is a good example.
+This problem is a good example. It’s rated 2100, which I should be able to have at least some intuition for, not completely zero.
 
 > I literally had no intuition. What do I do?
 
-Here is what I did, wrong turns included.
+Here is what I did, wrong turns included. It’s more of an exploration towards the solution than the solution itself: the documentation of smelling each condition.
 
 > Indented lines like this are what was going through my head.
 
