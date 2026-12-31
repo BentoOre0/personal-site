@@ -7,7 +7,7 @@ tags: ['competitive-programming', 'signals-and-systems']
 
 In contests I often have an intuition as to how to start, but sometimes I genuinely don’t know what to do. So on this problem I practised something else, which I call **smelling the conditions**. Find a bound, ask why it’s true, and reason from there.
 
-This problem is a good example. It’s rated 2100, which I should be able to have at least some intuition for, not completely zero. I think this problem is worth a blog because I found a clever little inspiration from my signals classes.
+This problem is a good example. It’s rated 2100, which I should be able to have at least some intuition for, not completely zero. I think this problem is worth a blog because I also found a clever little inspiration from my signals classes as I progressed through it.
 
 > I literally had no intuition. What do I do?
 

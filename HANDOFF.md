@@ -351,7 +351,8 @@ with eight diagram PNGs. Seen on localhost as it went.
   sixth, rev 6.4 to 6.5, adds the `signals-and-systems` tag, his request,
   which builds an eighth page, its tag archive. A seventh, rev 6.5 to 6.6,
   adds to the intro why the problem is worth a post: the signals
-  inspiration.
+  inspiration. An eighth, rev 6.6 to 6.7, rewords it to his "also ... as I
+  progressed through" version.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
