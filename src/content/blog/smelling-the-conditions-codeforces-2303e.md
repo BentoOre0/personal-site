@@ -11,7 +11,7 @@ This problem is a good example.
 
 > I literally had no intuition. What do I do?
 
-Here is what I did, wrong turns included.
+Here is what I did, wrong turns included. It’s more of an exploration towards the solution than the solution itself: the documentation of smelling each condition.
 
 > Indented lines like this are what was going through my head.
 

@@ -15,7 +15,7 @@ session logs and no longer read as a handoff.
 commit sha; it was wrong within two commits every time, so it names the
 branch now and the rev block at the foot of the site dates the deploy.
 
-**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-up fixes are live once their PR merges. The
+**Everything in this file is live up to and including `## 15 Nov`** (PRs #12 and #13). `## 31 Dec` went up with PR #14; its follow-ups went up with #15, and the intro line is live once its PR merges. The
 11 Sep note and the 1 Nov Bellhop work went up with PR #10, and the sketch's
 SVG-to-PNG swap with PR #11. The résumé link will need repointing again
 whenever the PDF is reuploaded; see `## 8 Sep`.
@@ -327,7 +327,11 @@ with eight diagram PNGs. Seen on localhost as it went.
   `value n`. The renamed code was compiled and run on samples 1 and 2. A second commit, rev 5.3 to 5.4,
   renamed `rootcount` to `leafcount` the same way. A third, rev 5.4 to 5.5,
   added point 4 to the Scratch work exchange argument, at his direction:
-  the count survives the GM moving, not just the instructions.
+  the count survives the GM moving, not just the instructions. All three went up
+  with PR #15.
+- **Intro line, `fix/post-2303e-intro`, rev 5.5 to 5.6**, at his direction:
+  the post says it is an exploration towards the solution, the
+  documentation of smelling each condition, rather than the solution.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
