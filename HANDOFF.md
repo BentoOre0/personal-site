@@ -332,6 +332,8 @@ with eight diagram PNGs. Seen on localhost as it went.
 - **Intro line, `fix/post-2303e-intro`, rev 5.5 to 5.6**, at his direction:
   the post says it is an exploration towards the solution, the
   documentation of smelling each condition, rather than the solution.
+  A second commit, rev 5.6 to 5.7, opens the post on his intuition line;
+  the "meta intuition and proof by AC" sentence was cut at his request.
 - **The dev server can serve a stale post** after an edit to a content
   file. Restarting it fixed it once this session.
 - `npm audit` reports moderate and high findings in `astro`, `css-what` and
